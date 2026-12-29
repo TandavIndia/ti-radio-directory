@@ -1,12 +1,92 @@
 [
   {
     "id": "ti-lofi-1",
-    "name": "Lofi Study Beats",
+    "name": "Lofi Study & Relax Beats",
     "category": "Focus Lo-Fi",
     "language": "Instrumental",
-    "state": "India",
+    "state": "Study Room",
     "url": "https://play.streamafrica.net/lofiradio",
     "backup_url": "",
+    "hls": false
+  },
+  {
+    "id": "ti-study-soma-drone",
+    "name": "Deep Focus Ambient Drone Zone",
+    "category": "Deep Study",
+    "language": "Instrumental",
+    "state": "No Lyrics",
+    "url": "https://ice1.somafm.com/dronezone-128-mp3",
+    "backup_url": "https://ice2.somafm.com/dronezone-128-mp3",
+    "hls": false
+  },
+  {
+    "id": "ti-study-soma-grooves",
+    "name": "Late Night Study — Chillout Beats",
+    "category": "Night Study",
+    "language": "Instrumental",
+    "state": "Exam Prep",
+    "url": "https://ice1.somafm.com/groovesalad-128-mp3",
+    "backup_url": "https://ice2.somafm.com/groovesalad-128-mp3",
+    "hls": false
+  },
+  {
+    "id": "ti-study-soma-lush",
+    "name": "Calm Focus Soft Chill & Vocals",
+    "category": "Calm Focus",
+    "language": "Instrumental",
+    "state": "Study & Sleep",
+    "url": "https://ice1.somafm.com/lush-128-mp3",
+    "backup_url": "https://ice2.somafm.com/lush-128-mp3",
+    "hls": false
+  },
+  {
+    "id": "ti-study-soma-spacestation",
+    "name": "Deep Work Space Ambient Flow",
+    "category": "Deep Study",
+    "language": "Instrumental",
+    "state": "Coding & Study",
+    "url": "https://ice1.somafm.com/spacestation-128-mp3",
+    "backup_url": "https://ice2.somafm.com/spacestation-128-mp3",
+    "hls": false
+  },
+  {
+    "id": "ti-study-soma-deepspace",
+    "name": "Night Revision — Zero Distraction",
+    "category": "Night Study",
+    "language": "Instrumental",
+    "state": "No Lyrics",
+    "url": "https://ice1.somafm.com/deepspaceone-128-mp3",
+    "backup_url": "https://ice2.somafm.com/deepspaceone-128-mp3",
+    "hls": false
+  },
+  {
+    "id": "ti-study-soma-vaporwaves",
+    "name": "Lo-Fi Synth Coding & Focus Flow",
+    "category": "Focus Lo-Fi",
+    "language": "Instrumental",
+    "state": "Focus Beats",
+    "url": "https://ice1.somafm.com/vaporwaves-128-mp3",
+    "backup_url": "https://ice2.somafm.com/vaporwaves-128-mp3",
+    "hls": false
+  },
+  {
+    "id": "ti-study-soma-fluid",
+    "name": "Hip-Hop Lo-Fi Chill Study Beats",
+    "category": "Focus Lo-Fi",
+    "language": "Instrumental",
+    "state": "Student Beats",
+    "url": "https://ice1.somafm.com/fluid-128-mp3",
+    "backup_url": "https://ice2.somafm.com/fluid-128-mp3",
+    "hls": false
+  },
+  {
+    "id": "ti-study-soma-suburbs",
+    "name": "Morning Revision World Chill",
+    "category": "Calm Focus",
+    "language": "Instrumental",
+    "state": "Morning Prep",
+    "url": "https://ice1.somafm.com/suburbsofgoa-128-mp3",
+    "backup_url": "https://ice2.somafm.com/suburbsofgoa-128-mp3",
     "hls": false
   },
   {
