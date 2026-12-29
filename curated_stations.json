@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ti-lofi-1",
+    "name": "Lofi Girl Study Beats",
+    "category": "Focus Lo-Fi",
+    "language": "Instrumental",
+    "state": "India",
+    "url": "https://play.streamafrica.net/lofiradio",
+    "backup_url": "",
+    "hls": false
+  },
+  {
+    "id": "air-vividh",
+    "name": "AIR Vividh Bharati",
+    "category": "AIR & News",
+    "language": "Hindi",
+    "state": "All India",
+    "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
+    "backup_url": "",
+    "hls": true
+  },
+  {
+    "id": "air-fm-gold",
+    "name": "AIR FM Gold Delhi",
+    "category": "AIR & News",
+    "language": "Hindi",
+    "state": "Delhi",
+    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio00564kbps.m3u8",
+    "backup_url": "",
+    "hls": true
+  }
+]
