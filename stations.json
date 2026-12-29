@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:48:34.892Z",
+  "updated_at": "2026-12-29T19:18:27.978Z",
   "count": 180,
   "stations": [
     {
@@ -173,22 +173,22 @@
       "hls": false
     },
     {
-      "id": "97f4ca7a-7571-4aeb-b325-d98166a76153",
-      "name": "Kumar Sanu Radio",
-      "category": "Hindi",
-      "language": "",
-      "state": "India",
-      "url": "https://stream-164.zeno.fm/shxt7qxapy8uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
       "id": "b17fe09a-96b0-46ef-9e2e-5c56faa9d0aa",
       "name": "Radio Hungama Bollywood Dil Se",
       "category": "Hindi",
       "language": "hindi",
       "state": "India",
       "url": "https://stream.zeno.fm/143d7gty24zuv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "97f4ca7a-7571-4aeb-b325-d98166a76153",
+      "name": "Kumar Sanu Radio",
+      "category": "Hindi",
+      "language": "",
+      "state": "India",
+      "url": "https://stream-164.zeno.fm/shxt7qxapy8uv",
       "backup_url": "",
       "hls": false
     },
@@ -213,32 +213,22 @@
       "hls": false
     },
     {
-      "id": "8d500dcb-6352-4009-aae2-5a095021ff2a",
-      "name": "Nostalgic Bollywood 90s",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://www.desizoneradio.com/relay3",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "cf14e191-7c3d-42c6-bad4-96f87cc10d4f",
-      "name": "Filmy Mirchi",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://stream-142.zeno.fm/6n6ewddtad0uv?zs=cKmM_ShzRUaR2AGnxhugOg",
-      "backup_url": "",
-      "hls": false
-    },
-    {
       "id": "a41bfe8f-e6c7-4f2b-96a9-928755b65641",
       "name": "evergreen-tamil-radio",
       "category": "South",
       "language": "tamil",
       "state": "India",
       "url": "https://stream.zeno.fm/2fhh49f3zf8uv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "8d500dcb-6352-4009-aae2-5a095021ff2a",
+      "name": "Nostalgic Bollywood 90s",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://www.desizoneradio.com/relay3",
       "backup_url": "",
       "hls": false
     },
@@ -253,12 +243,12 @@
       "hls": false
     },
     {
-      "id": "53e1a910-fb05-4d22-9a1c-575ca771e0d8",
-      "name": "60sforever",
+      "id": "cf14e191-7c3d-42c6-bad4-96f87cc10d4f",
+      "name": "Filmy Mirchi",
       "category": "Hindi",
       "language": "hindi",
       "state": "India",
-      "url": "https://stream.zeno.fm/btrks671ynhvv",
+      "url": "https://stream-142.zeno.fm/6n6ewddtad0uv?zs=cKmM_ShzRUaR2AGnxhugOg",
       "backup_url": "",
       "hls": false
     },
@@ -273,12 +263,12 @@
       "hls": false
     },
     {
-      "id": "4433ce8a-e642-4e2a-91ba-0cd9f4666949",
-      "name": "bombaybeats",
+      "id": "53e1a910-fb05-4d22-9a1c-575ca771e0d8",
+      "name": "60sforever",
       "category": "Hindi",
       "language": "hindi",
       "state": "India",
-      "url": "https://strmreg.1.fm/bombaybeats_mobile_mp3",
+      "url": "https://stream.zeno.fm/btrks671ynhvv",
       "backup_url": "",
       "hls": false
     },
@@ -293,6 +283,16 @@
       "hls": false
     },
     {
+      "id": "4433ce8a-e642-4e2a-91ba-0cd9f4666949",
+      "name": "bombaybeats",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://strmreg.1.fm/bombaybeats_mobile_mp3",
+      "backup_url": "",
+      "hls": false
+    },
+    {
       "id": "6560f39b-7a31-4f77-abf1-8cb9528c51c0",
       "name": "Radio Retro Bollywood 90s",
       "category": "Hindi",
@@ -303,22 +303,22 @@
       "hls": false
     },
     {
-      "id": "2b737067-44b7-445a-9ddc-df55ce7a7763",
-      "name": "80s-tamil-hits",
-      "category": "South",
-      "language": "tamil",
-      "state": "India",
-      "url": "https://stream.zeno.fm/48w230kx8vzuv.aac",
-      "backup_url": "",
-      "hls": false
-    },
-    {
       "id": "db96d521-d1cf-4ce0-8044-e67566361400",
       "name": "Radio Hotstar",
       "category": "Hindi",
       "language": "hindi",
       "state": "India",
       "url": "https://leo.streamerr.co/8004/stream",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "2b737067-44b7-445a-9ddc-df55ce7a7763",
+      "name": "80s-tamil-hits",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://stream.zeno.fm/48w230kx8vzuv.aac",
       "backup_url": "",
       "hls": false
     },
@@ -343,6 +343,16 @@
       "hls": false
     },
     {
+      "id": "11b5beae-2a84-436b-a1bd-d51443ac8b28",
+      "name": "sun-tamil-radio",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://stream.zeno.fm/yavek61461zuv.aac",
+      "backup_url": "",
+      "hls": false
+    },
+    {
       "id": "de7b0868-91ab-4b25-a8dc-9d5f82314212",
       "name": "Radio Udaan",
       "category": "Hindi",
@@ -353,12 +363,12 @@
       "hls": false
     },
     {
-      "id": "11b5beae-2a84-436b-a1bd-d51443ac8b28",
-      "name": "sun-tamil-radio",
-      "category": "South",
-      "language": "tamil",
-      "state": "India",
-      "url": "https://stream.zeno.fm/yavek61461zuv.aac",
+      "id": "69e0eaa8-a386-4cd6-872e-8a4c8b13be66",
+      "name": "News Radio (India)",
+      "category": "AIR & News",
+      "language": "english",
+      "state": "Karnātaka",
+      "url": "https://a2.asurahosting.com:8160/radio.mp3",
       "backup_url": "",
       "hls": false
     },
@@ -373,12 +383,12 @@
       "hls": false
     },
     {
-      "id": "024897c7-8327-4d47-90f2-7e8c5d57d467",
-      "name": "Bollywood classic songs",
-      "category": "Hindi",
-      "language": "hindi",
+      "id": "02a12b70-fe99-4280-a813-3d7c567ec450",
+      "name": "tamil-latest-hits-radio",
+      "category": "South",
+      "language": "tamil",
       "state": "India",
-      "url": "https://node-12.zeno.fm/60ef4p33vxquv?rj-ttl=5&rj-tok=AAABc-OCFngAs_AvDsY_StEpMg",
+      "url": "https://stream.zeno.fm/dkxftg6k7tzuv",
       "backup_url": "",
       "hls": false
     },
@@ -393,44 +403,14 @@
       "hls": false
     },
     {
-      "id": "02a12b70-fe99-4280-a813-3d7c567ec450",
-      "name": "tamil-latest-hits-radio",
-      "category": "South",
-      "language": "tamil",
-      "state": "India",
-      "url": "https://stream.zeno.fm/dkxftg6k7tzuv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "2a2132d9-3c72-4c11-a49f-ced18a9e2432",
-      "name": "AIR FM Rainbow Delhi",
-      "category": "AIR & News",
-      "language": "english",
-      "state": "Delhi",
-      "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi02/air002_Auto.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "69e0eaa8-a386-4cd6-872e-8a4c8b13be66",
-      "name": "News Radio (India)",
-      "category": "AIR & News",
-      "language": "english",
-      "state": "Karnātaka",
-      "url": "https://a2.asurahosting.com:8160/radio.mp3",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "35753750-c632-4790-a42b-f591b254dd3f",
-      "name": "Aaj Tak News Radio Live",
-      "category": "AIR & News",
+      "id": "024897c7-8327-4d47-90f2-7e8c5d57d467",
+      "name": "Bollywood classic songs",
+      "category": "Hindi",
       "language": "hindi",
       "state": "India",
-      "url": "https://feeds.intoday.in/aajtak/api/master.m3u8",
+      "url": "https://node-12.zeno.fm/60ef4p33vxquv?rj-ttl=5&rj-tok=AAABc-OCFngAs_AvDsY_StEpMg",
       "backup_url": "",
-      "hls": true
+      "hls": false
     },
     {
       "id": "49c50ac4-dfaa-4932-9850-d217bac35c69",
@@ -439,226 +419,6 @@
       "language": "english",
       "state": "India",
       "url": "https://stream.zeno.fm/88thk459f0hvv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "33fcdf94-5605-49bb-8e34-206f38c335dc",
-      "name": "Goldy Evergreen",
-      "category": "Top India",
-      "language": "",
-      "state": "India",
-      "url": "https://stream.zeno.fm/n2fd0edh9k8uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "4d0ffd4f-ad19-4f8a-8327-cd2ff889f5d3",
-      "name": "Vividh Bharati Telugu Vijayawada",
-      "category": "AIR & News",
-      "language": "telugu",
-      "state": "Andhra Pradesh",
-      "url": "https://radio.wavespb.com/live/0beac8e921bbfdbb/0beac8e921bbfdbb.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "db15bf87-980c-4388-a142-b0171a06ed46",
-      "name": "Mohammed Rafi",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://stream.zeno.fm/6yqvumgfxtzuv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "6ba5e96e-4cfb-4dbb-9872-eb50cb946e53",
-      "name": "goldenvoiceradio",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://stream.zeno.fm/s3sqemewrg0uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "affabd4d-31ef-4296-9ab8-db55a7debc38",
-      "name": "big-fm-tamil",
-      "category": "South",
-      "language": "tamil",
-      "state": "India",
-      "url": "https://stream.zeno.fm/r2gn1pgm4qruv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "3c6bb986-4d87-498e-add8-636b5e40c4c5",
-      "name": "tamil-panpalai",
-      "category": "South",
-      "language": "tamil",
-      "state": "India",
-      "url": "https://tamilpanpalai.radioca.st/ind",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "d4cda64d-1c66-4a8a-a6ae-7a9cf61e24aa",
-      "name": "Hindi Retro Hits Radio",
-      "category": "Hindi",
-      "language": "english",
-      "state": "India",
-      "url": "https://stream-006.zeno.fm/v2zfmxef798uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "de87b1e5-9108-4e1f-a602-53af7547ca8a",
-      "name": "All India Radio News 24X7",
-      "category": "AIR & News",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio002/hlspbaudio002_Auto.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "33ec3f1d-b86a-45ab-a8c6-c6940ac77753",
-      "name": "Bollywood 2000's Radio",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://drive.uber.radio/uber/bollywood2000s/icecast.audio",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "577b5acc-a005-4d7b-8f15-62d729878dc3",
-      "name": "Hello FM 106.4",
-      "category": "South",
-      "language": "tamil",
-      "state": "Tamil Nādu",
-      "url": "https://listen.openstream.co/4428/audio",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "30955af2-4f23-4bb2-aae4-c3f62f49facd",
-      "name": "friendstamilfm",
-      "category": "South",
-      "language": "tamil",
-      "state": "India",
-      "url": "https://usa15.fastcast4u.com/proxy/tammus00?mp=/;",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "15d870bb-86aa-4f97-8360-b586f71886d4",
-      "name": "Radio Digital Malayali",
-      "category": "Focus Lo-Fi",
-      "language": "malayalam",
-      "state": "Kerala",
-      "url": "https://radio.digitalmalayali.in/listen/stream/radio.mp3",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "486ea90c-e280-45ed-8ea7-03c08a80a826",
-      "name": "Kalai Fm-TAMIL",
-      "category": "South",
-      "language": "tamil",
-      "state": "Tamil Nādu",
-      "url": "https://stream.zenolive.com/2vghnwshsqzuv.aac",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "75d9a112-bc4e-4e35-a04f-115a19453361",
-      "name": "Swachh Radio Navi Mumbai",
-      "category": "Hindi",
-      "language": "english",
-      "state": "India",
-      "url": "https://stream.zeno.fm/4dycn4hmffhvv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "0e2c2465-333c-4c40-b90e-286993b2aae4",
-      "name": "mirchitop20",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://drive.uber.radio/uber/bollywoodnow/icecast.audio",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "fcfb0919-27a6-46cd-9cef-55f48833b077",
-      "name": "AR RADIO",
-      "category": "South",
-      "language": "hindi",
-      "state": "Kerala",
-      "url": "https://free.rcast.net/200660",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "7d890611-7ce1-42a8-b94f-c00105e2a2d4",
-      "name": "News Radio Hindi (न्यूज़ रेडियो हिंदी)",
-      "category": "AIR & News",
-      "language": "hindi",
-      "state": "Karnātaka",
-      "url": "https://a1.asurahosting.com/listen/news_radio_hindi/radio.mp3",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "74d38be4-c044-40b0-a897-2bd3aea0d2b1",
-      "name": "bollywoodandbeyond",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://s6.yesstreaming.net/proxy/john1237?mp=/live",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "7bfa32e7-a239-4f59-904a-fcf602b06404",
-      "name": "kannadahits",
-      "category": "South",
-      "language": "kannada",
-      "state": "India",
-      "url": "https://stream.zeno.fm/68snnbug8rhvv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "41bc81db-6d6e-4bc2-8728-2194d1513635",
-      "name": "89-4-tamil-fm",
-      "category": "South",
-      "language": "tamil",
-      "state": "India",
-      "url": "https://centova.aarenworld.com/proxy/894tamilfm/stream",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "b2de2f21-3619-4add-8e14-235c5589fcc1",
-      "name": "SVBC TTD Radio",
-      "category": "Bhakti",
-      "language": "telugu",
-      "state": "Andhra Pradesh",
-      "url": "https://radio.mslivecdn.com:6278/stream",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "5cea306e-7cc0-4a14-9ac1-d2e47133fdf1",
-      "name": "MixiFy Evergreen Hits",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://server.mixify.in:8010/",
       "backup_url": "",
       "hls": false
     },
@@ -673,42 +433,232 @@
       "hls": false
     },
     {
-      "id": "eed87399-8146-43bc-94f0-525c9b0d8e6a",
-      "name": "Desi Hits 2000s",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://www.desizoneradio.com/relay2",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "d130bf95-bd4e-45ff-93ca-e096cb3f9930",
-      "name": "hitsofbollywood",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://node-08.zeno.fm/a2gyqzwpwfeuv.aac?rj-ttl=5&rj-tok=AAABc6yhYroA-BQkZAca7Yj0jA",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "fef53827-b49b-4115-b2d9-259f8f9ff705",
-      "name": "FM Rainbow Hyderabad",
-      "category": "South",
-      "language": "telugu",
-      "state": "Telangāna",
-      "url": "https://radio.wavespb.com/live/3a02c5c035815bb9/3a02c5c035815bb9.m3u8",
+      "id": "2a2132d9-3c72-4c11-a49f-ced18a9e2432",
+      "name": "AIR FM Rainbow Delhi",
+      "category": "AIR & News",
+      "language": "english",
+      "state": "Delhi",
+      "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi02/air002_Auto.m3u8",
       "backup_url": "",
       "hls": true
     },
     {
-      "id": "1bbb4664-d187-49f1-b328-b2f3888fef36",
-      "name": "New Hits Of Bollywood",
-      "category": "Hindi",
+      "id": "35753750-c632-4790-a42b-f591b254dd3f",
+      "name": "Aaj Tak News Radio Live",
+      "category": "AIR & News",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://feeds.intoday.in/aajtak/api/master.m3u8",
+      "backup_url": "",
+      "hls": true
+    },
+    {
+      "id": "4d0ffd4f-ad19-4f8a-8327-cd2ff889f5d3",
+      "name": "Vividh Bharati Telugu Vijayawada",
+      "category": "AIR & News",
+      "language": "telugu",
+      "state": "Andhra Pradesh",
+      "url": "https://radio.wavespb.com/live/0beac8e921bbfdbb/0beac8e921bbfdbb.m3u8",
+      "backup_url": "",
+      "hls": true
+    },
+    {
+      "id": "15d870bb-86aa-4f97-8360-b586f71886d4",
+      "name": "Radio Digital Malayali",
+      "category": "Focus Lo-Fi",
+      "language": "malayalam",
+      "state": "Kerala",
+      "url": "https://radio.digitalmalayali.in/listen/stream/radio.mp3",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "577b5acc-a005-4d7b-8f15-62d729878dc3",
+      "name": "Hello FM 106.4",
+      "category": "South",
+      "language": "tamil",
+      "state": "Tamil Nādu",
+      "url": "https://listen.openstream.co/4428/audio",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "3c6bb986-4d87-498e-add8-636b5e40c4c5",
+      "name": "tamil-panpalai",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://tamilpanpalai.radioca.st/ind",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "affabd4d-31ef-4296-9ab8-db55a7debc38",
+      "name": "big-fm-tamil",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://stream.zeno.fm/r2gn1pgm4qruv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "33fcdf94-5605-49bb-8e34-206f38c335dc",
+      "name": "Goldy Evergreen",
+      "category": "Top India",
       "language": "",
-      "state": "Mahārāshtra",
-      "url": "https://stream-146.zeno.fm/rqqps6cbe3quv?zs=loHp_DNyRPiAxC52AL95hg",
+      "state": "India",
+      "url": "https://stream.zeno.fm/n2fd0edh9k8uv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "d4cda64d-1c66-4a8a-a6ae-7a9cf61e24aa",
+      "name": "Hindi Retro Hits Radio",
+      "category": "Hindi",
+      "language": "english",
+      "state": "India",
+      "url": "https://stream-006.zeno.fm/v2zfmxef798uv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "db15bf87-980c-4388-a142-b0171a06ed46",
+      "name": "Mohammed Rafi",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://stream.zeno.fm/6yqvumgfxtzuv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "30955af2-4f23-4bb2-aae4-c3f62f49facd",
+      "name": "friendstamilfm",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://usa15.fastcast4u.com/proxy/tammus00?mp=/;",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "75d9a112-bc4e-4e35-a04f-115a19453361",
+      "name": "Swachh Radio Navi Mumbai",
+      "category": "Hindi",
+      "language": "english",
+      "state": "India",
+      "url": "https://stream.zeno.fm/4dycn4hmffhvv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "fcfb0919-27a6-46cd-9cef-55f48833b077",
+      "name": "AR RADIO",
+      "category": "South",
+      "language": "hindi",
+      "state": "Kerala",
+      "url": "https://free.rcast.net/200660",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "6ba5e96e-4cfb-4dbb-9872-eb50cb946e53",
+      "name": "goldenvoiceradio",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://stream.zeno.fm/s3sqemewrg0uv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "7d890611-7ce1-42a8-b94f-c00105e2a2d4",
+      "name": "News Radio Hindi (न्यूज़ रेडियो हिंदी)",
+      "category": "AIR & News",
+      "language": "hindi",
+      "state": "Karnātaka",
+      "url": "https://a1.asurahosting.com/listen/news_radio_hindi/radio.mp3",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "33ec3f1d-b86a-45ab-a8c6-c6940ac77753",
+      "name": "Bollywood 2000's Radio",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://drive.uber.radio/uber/bollywood2000s/icecast.audio",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "de87b1e5-9108-4e1f-a602-53af7547ca8a",
+      "name": "All India Radio News 24X7",
+      "category": "AIR & News",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio002/hlspbaudio002_Auto.m3u8",
+      "backup_url": "",
+      "hls": true
+    },
+    {
+      "id": "7bfa32e7-a239-4f59-904a-fcf602b06404",
+      "name": "kannadahits",
+      "category": "South",
+      "language": "kannada",
+      "state": "India",
+      "url": "https://stream.zeno.fm/68snnbug8rhvv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "486ea90c-e280-45ed-8ea7-03c08a80a826",
+      "name": "Kalai Fm-TAMIL",
+      "category": "South",
+      "language": "tamil",
+      "state": "Tamil Nādu",
+      "url": "https://stream.zenolive.com/2vghnwshsqzuv.aac",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "0e2c2465-333c-4c40-b90e-286993b2aae4",
+      "name": "mirchitop20",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://drive.uber.radio/uber/bollywoodnow/icecast.audio",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "41bc81db-6d6e-4bc2-8728-2194d1513635",
+      "name": "89-4-tamil-fm",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://centova.aarenworld.com/proxy/894tamilfm/stream",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "74d38be4-c044-40b0-a897-2bd3aea0d2b1",
+      "name": "bollywoodandbeyond",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://s6.yesstreaming.net/proxy/john1237?mp=/live",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "0dfae06a-5e7b-438a-a509-aaacd94bc6b2",
+      "name": "KS CHITRA",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://stream-46.zeno.fm/aad4e51qz7zuv?zs=KFvl1-YuQkuqY2m7VeO4hQ",
       "backup_url": "",
       "hls": false
     },
@@ -723,12 +673,102 @@
       "hls": false
     },
     {
+      "id": "b2de2f21-3619-4add-8e14-235c5589fcc1",
+      "name": "SVBC TTD Radio",
+      "category": "Bhakti",
+      "language": "telugu",
+      "state": "Andhra Pradesh",
+      "url": "https://radio.mslivecdn.com:6278/stream",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "1bbb4664-d187-49f1-b328-b2f3888fef36",
+      "name": "New Hits Of Bollywood",
+      "category": "Hindi",
+      "language": "",
+      "state": "Mahārāshtra",
+      "url": "https://stream-146.zeno.fm/rqqps6cbe3quv?zs=loHp_DNyRPiAxC52AL95hg",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "eed87399-8146-43bc-94f0-525c9b0d8e6a",
+      "name": "Desi Hits 2000s",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://www.desizoneradio.com/relay2",
+      "backup_url": "",
+      "hls": false
+    },
+    {
       "id": "fce74d2f-b975-4fdd-888e-e4db23ac4663",
       "name": "BOLLYWOOD SAD SONGS",
       "category": "Hindi",
       "language": "",
       "state": "India",
       "url": "https://stream.zeno.fm/yvqymrxdxi7vv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "fef53827-b49b-4115-b2d9-259f8f9ff705",
+      "name": "FM Rainbow Hyderabad",
+      "category": "South",
+      "language": "telugu",
+      "state": "Telangāna",
+      "url": "https://radio.wavespb.com/live/3a02c5c035815bb9/3a02c5c035815bb9.m3u8",
+      "backup_url": "",
+      "hls": true
+    },
+    {
+      "id": "d130bf95-bd4e-45ff-93ca-e096cb3f9930",
+      "name": "hitsofbollywood",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://node-08.zeno.fm/a2gyqzwpwfeuv.aac?rj-ttl=5&rj-tok=AAABc6yhYroA-BQkZAca7Yj0jA",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "5cea306e-7cc0-4a14-9ac1-d2e47133fdf1",
+      "name": "MixiFy Evergreen Hits",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://server.mixify.in:8010/",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "d3e8d3a0-d54e-4ae4-b8dc-45d57ad99074",
+      "name": "Radio 24",
+      "category": "Hindi",
+      "language": "english",
+      "state": "Mahārāshtra",
+      "url": "https://s7.everestcast.com:1155/stream",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "dd185593-9461-476e-83a0-8f306ef23e33",
+      "name": "aby_tamil_fm",
+      "category": "South",
+      "language": "tamil",
+      "state": "Tamil Nādu",
+      "url": "https://stream-179.surfernetwork.com/nam8d1h6gxquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJuYW04ZDFoNmd4cXV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJuWWNjVVJsWFNLV0dIdmRrS1ZKQXpBIiwiaWF0IjoxNzg0NTMwOTk3LCJleHAiOjE3ODQ1MzEwNTd9.K7Ee7vExj1audPeIkkO4lbFBr7LXgNwoG4pkwD4d1kE",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "581375b5-583e-487e-9330-5aa0a79ce4bf",
+      "name": "Radio City 91.1 Chennai",
+      "category": "South",
+      "language": "tamil",
+      "state": "Tamil Nādu",
+      "url": "https://listen.openstream.co/4426/audio",
       "backup_url": "",
       "hls": false
     },
@@ -741,6 +781,26 @@
       "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio026/hlspbaudio026_Auto.m3u8",
       "backup_url": "",
       "hls": true
+    },
+    {
+      "id": "88a37ee8-b59c-4647-9e9c-318942894cb5",
+      "name": "sooriyanfm",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://radio.lotustechnologieslk.net:8006/;stream.mp3",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "9534e371-74ca-454b-b945-1cfd551eb593",
+      "name": "Gazal Radio London",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://streaming.webhostnepal.com/8018/stream",
+      "backup_url": "",
+      "hls": false
     },
     {
       "id": "6dea9436-96bd-480a-adf6-ec44038f7235",
@@ -763,72 +823,22 @@
       "hls": false
     },
     {
-      "id": "581375b5-583e-487e-9330-5aa0a79ce4bf",
-      "name": "Radio City 91.1 Chennai",
-      "category": "South",
-      "language": "tamil",
-      "state": "Tamil Nādu",
-      "url": "https://listen.openstream.co/4426/audio",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "9534e371-74ca-454b-b945-1cfd551eb593",
-      "name": "Gazal Radio London",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://streaming.webhostnepal.com/8018/stream",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "d3e8d3a0-d54e-4ae4-b8dc-45d57ad99074",
-      "name": "Radio 24",
-      "category": "Hindi",
-      "language": "english",
-      "state": "Mahārāshtra",
-      "url": "https://s7.everestcast.com:1155/stream",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "88a37ee8-b59c-4647-9e9c-318942894cb5",
-      "name": "sooriyanfm",
-      "category": "South",
-      "language": "tamil",
-      "state": "India",
-      "url": "https://radio.lotustechnologieslk.net:8006/;stream.mp3",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "003e39e9-aee0-4941-951e-0b8441f647a6",
-      "name": "Air telugu",
-      "category": "AIR & News",
-      "language": "telugu",
-      "state": "India",
-      "url": "https://stream-151.zeno.fm/7kbt507d3qzuv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "56ee995c-76d3-468a-93f2-9d8b8c8d8ca1",
-      "name": "Rafi hit songs",
+      "id": "36592ca8-fed2-4d2d-8d30-4b4ae1290d4f",
+      "name": "Red FM 93.5",
       "category": "Top India",
       "language": "",
       "state": "India",
-      "url": "https://stream-143.zeno.fm/0zkr7x8ztm0uv?zs=WTPQx8TiQXSo11XU0iyTAQ",
+      "url": "https://stream.zeno.fm/9phrkb1e3v8uv",
       "backup_url": "",
       "hls": false
     },
     {
-      "id": "dd185593-9461-476e-83a0-8f306ef23e33",
-      "name": "aby_tamil_fm",
-      "category": "South",
-      "language": "tamil",
-      "state": "Tamil Nādu",
-      "url": "https://stream-179.surfernetwork.com/nam8d1h6gxquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJuYW04ZDFoNmd4cXV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJuWWNjVVJsWFNLV0dIdmRrS1ZKQXpBIiwiaWF0IjoxNzg0NTMwOTk3LCJleHAiOjE3ODQ1MzEwNTd9.K7Ee7vExj1audPeIkkO4lbFBr7LXgNwoG4pkwD4d1kE",
+      "id": "b8d3d3ce-3670-4cc2-92bc-7fd4b0ba6a5f",
+      "name": "Bhaktisudha",
+      "category": "Bhakti",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://n0a.radiojar.com/cfqyfcspcv8uv",
       "backup_url": "",
       "hls": false
     },
@@ -843,72 +853,22 @@
       "hls": true
     },
     {
-      "id": "f59663f6-0684-4c4f-9824-6f28f64d6aa7",
-      "name": "Classic Radio Bhakti Sangeet",
-      "category": "Bhakti",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://stream.zeno.fm/epylmeu4zf7vv",
+      "id": "a2cd0af0-d0ce-482d-8c9d-a16d8ada74ad",
+      "name": "Radio 88 Jazz",
+      "category": "Top India",
+      "language": "",
+      "state": "Karnātaka",
+      "url": "https://stream.zeno.fm/qk5gr16529duv",
       "backup_url": "",
       "hls": false
     },
     {
-      "id": "ef86293f-ff84-4b91-84f4-5912c177ec0c",
-      "name": "AIR KODAI FM",
+      "id": "003e39e9-aee0-4941-951e-0b8441f647a6",
+      "name": "Air telugu",
       "category": "AIR & News",
-      "language": "tamil",
-      "state": "Tamil Nādu",
-      "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "0dfae06a-5e7b-438a-a509-aaacd94bc6b2",
-      "name": "KS CHITRA",
-      "category": "South",
-      "language": "tamil",
+      "language": "telugu",
       "state": "India",
-      "url": "https://stream-46.zeno.fm/aad4e51qz7zuv?zs=KFvl1-YuQkuqY2m7VeO4hQ",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "1b118e06-bec2-404e-88e7-a5927cb6a4fc",
-      "name": "AIR Kolhapur",
-      "category": "AIR & News",
-      "language": "english",
-      "state": "Mahārāshtra",
-      "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "4c9b5f1c-8d3b-4855-9ac0-eb9cf56a2566",
-      "name": "Vividh Bharti Mumbai",
-      "category": "AIR & News",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio011/hlspbaudio011_Auto.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "b8d3d3ce-3670-4cc2-92bc-7fd4b0ba6a5f",
-      "name": "Bhaktisudha",
-      "category": "Bhakti",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://n0a.radiojar.com/cfqyfcspcv8uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "0206f5d4-90d3-4cdf-9d04-a3ff0ec1a5da",
-      "name": "RadioNev (24x Hits Music Station)",
-      "category": "Punjabi",
-      "language": "english",
-      "state": "Punjab",
-      "url": "https://a7.asurahosting.com:8140/radio.mp3",
+      "url": "https://stream-151.zeno.fm/7kbt507d3qzuv",
       "backup_url": "",
       "hls": false
     },
@@ -923,24 +883,14 @@
       "hls": true
     },
     {
-      "id": "34d73c8f-48d0-46ed-9e29-50626c38c194",
-      "name": "instrumental-music-radio",
-      "category": "South",
-      "language": "tamil",
+      "id": "f59663f6-0684-4c4f-9824-6f28f64d6aa7",
+      "name": "Classic Radio Bhakti Sangeet",
+      "category": "Bhakti",
+      "language": "hindi",
       "state": "India",
-      "url": "https://azuracast.vibesounds.in:8030/radio.mp3",
+      "url": "https://stream.zeno.fm/epylmeu4zf7vv",
       "backup_url": "",
       "hls": false
-    },
-    {
-      "id": "9dfd7e54-2f02-46a0-ada6-0f5987014fe9",
-      "name": "Akashvani Surat",
-      "category": "AIR & News",
-      "language": "gujarati",
-      "state": "Gujarāt",
-      "url": "https://radio.wavespb.com/live/fc6ce69c53a3d739/fc6ce69c53a3d739.m3u8",
-      "backup_url": "",
-      "hls": true
     },
     {
       "id": "33f175ce-e140-44ff-8c9d-257522a8bfca",
@@ -949,166 +899,6 @@
       "language": "",
       "state": "India",
       "url": "https://stream.zeno.fm/p5ny63td1d0uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "9f069d02-970a-442e-bd1c-15d029b04def",
-      "name": "Agra Radio",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://stream.zeno.fm/m1krtxpk11zuv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "f1d46009-8170-42b6-aebd-21b15257a769",
-      "name": "Radio wow bollywood",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://stream.zeno.fm/d22wrdbst5quv.mp3",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "fd815d55-ac80-4c70-9d40-ea8c7cdf77f4",
-      "name": "thendral-fm-radio",
-      "category": "South",
-      "language": "tamil",
-      "state": "India",
-      "url": "https://stream.zeno.fm/xzt706p3h2zuv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "274c7642-7a97-422b-b1e9-956e9e5f1186",
-      "name": "Radio Mast Marathi",
-      "category": "Marathi",
-      "language": "english",
-      "state": "India",
-      "url": "https://stream.zeno.fm/8fqvoovoiwtuv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "585d5a8f-a080-44d0-8056-6305f7f7b857",
-      "name": "VB Telugu Hyderabad",
-      "category": "AIR & News",
-      "language": "telugu",
-      "state": "Telangāna",
-      "url": "https://radio.wavespb.com/live/89969ad91f106dde/89969ad91f106dde.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "5307adf1-a402-49bf-91eb-d2a4fdcbec81",
-      "name": "Vividh Bharati Service (VBS)",
-      "category": "AIR & News",
-      "language": "english",
-      "state": "India",
-      "url": "https://radio.wavespb.com/live/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "ef207ecc-0670-4034-96ca-eb57e70560a6",
-      "name": "radiobadal",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://stream.zeno.fm/nhrtcxg09u8uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "b70248dd-67a7-4c82-a5be-b4d9e3322835",
-      "name": "BEST OF AR RAHMAN TAMIL SONGS",
-      "category": "South",
-      "language": "",
-      "state": "Tamil Nādu",
-      "url": "https://stream-176.zeno.fm/p7b0e3ms97zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwN2IwZTNtczk3enV2IiwiaG9zdCI6InN0cmVhbS0xNzYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IklNa3dEVmF0VEYtVVo5ekQxUURkRVEiLCJpYXQiOjE3MjM3MjM0NTMsImV4cCI6MTcyMzcyMzUxM30.5coumX6SC7zgvRPEriGg9pnWNV6801uGjs4phyhSy6Q",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "40c7733c-558c-498b-afa0-85262cbcc916",
-      "name": "Shaiva Lahari",
-      "category": "Bhakti",
-      "language": "english",
-      "state": "India",
-      "url": "https://radio.shaivam.org/listen/shaiva-lahari/radio.mp3",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "055076b2-6995-4bb4-97c4-7ec36ab2819b",
-      "name": "Akashvani FM Rainbow Kolkata",
-      "category": "AIR & News",
-      "language": "bangla",
-      "state": "India",
-      "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio058/hlspbaudio05864kbps.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "ee7e7816-ab67-4e34-9684-66224df9804d",
-      "name": "Bollywood Gold Revivals",
-      "category": "Hindi",
-      "language": "english",
-      "state": "India",
-      "url": "https://stream.zenolive.com/0xsvm1nr7a5tv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "7f0bcc30-5fa9-4027-8dbf-94484068cb8b",
-      "name": "Bollywood 2000's",
-      "category": "Hindi",
-      "language": "",
-      "state": "India",
-      "url": "https://2.mystreaming.net/uber/bollywood2000s/icecast.audio",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "a1d47c6b-dc5b-448f-8f13-097467747d4a",
-      "name": "FM City 100.1",
-      "category": "South",
-      "language": "malayalam",
-      "state": "India",
-      "url": "https://stream-151.zeno.fm/4yfsm0d8n98uv?zs=vPZ4f9KeRxm234lLg5HvXw",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "800ebe45-0d3f-4f06-a4a7-63b4450ee460",
-      "name": "vividhbharathitamil",
-      "category": "AIR & News",
-      "language": "tamil",
-      "state": "India",
-      "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/playlist.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "61aee13c-9470-40f6-baef-c3fabd5079b3",
-      "name": "chellam-fm",
-      "category": "South",
-      "language": "tamil",
-      "state": "India",
-      "url": "https://sugu.radioca.st/stream/;stream/1",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "47bd7147-2726-4183-837c-07e4fc7f43eb",
-      "name": "Radio Gyansthali 89.6 FM",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "Uttar Pradesh",
-      "url": "https://streamasiacdn.atc-labs.com/gyansthali.aac",
       "backup_url": "",
       "hls": false
     },
@@ -1123,232 +913,32 @@
       "hls": false
     },
     {
-      "id": "d48b22cc-999d-44cc-80c1-22aa1f665e96",
-      "name": "Akashvani Visakhapatnam",
-      "category": "AIR & News",
-      "language": "telugu",
-      "state": "Andhra Pradesh",
-      "url": "https://radio.wavespb.com/live/8362d532bd498fd0/8362d532bd498fd0.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "8e30841f-01e0-4e5a-90a7-fd629f26beb5",
-      "name": "Pew Hits Desi",
-      "category": "Hindi",
-      "language": "bollywood",
-      "state": "Mahārāshtra",
-      "url": "https://pewhits.duckdns.org/stream/pewhitsdesi",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "a321426a-8815-44a4-9b56-936c665f9d94",
-      "name": "vagai-tamil-fm",
-      "category": "South",
-      "language": "tamil",
-      "state": "India",
-      "url": "https://vtfm2020-vtfm.radioca.st/stream",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "a0f09d07-716b-4d8f-9c83-23002fc9185c",
-      "name": "bollywooddance",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://drive.uber.radio/uber/bollywooddance/icecast.audio",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "a2cd0af0-d0ce-482d-8c9d-a16d8ada74ad",
-      "name": "Radio 88 Jazz",
-      "category": "Top India",
-      "language": "",
-      "state": "Karnātaka",
-      "url": "https://stream.zeno.fm/qk5gr16529duv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "1f4efed5-7654-49f2-bd7d-533668b288da",
-      "name": "Radio Manpasand",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://c5.radioboss.fm:18125/stream",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "73eba1fd-3bf7-48e7-9289-18084ee342e9",
-      "name": "Radio AMR Kannada",
-      "category": "South",
-      "language": "kannada",
-      "state": "India",
-      "url": "https://stream.zenolive.com/7g8axtgtsg0uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "b4776fcc-74d9-4d47-a5d6-ba1eb4f587e8",
-      "name": "RED FM Vancouver 89.1 FM / 93.1FM",
+      "id": "0206f5d4-90d3-4cdf-9d04-a3ff0ec1a5da",
+      "name": "RadioNev (24x Hits Music Station)",
       "category": "Punjabi",
-      "language": "punjabi",
-      "state": "India",
-      "url": "https://ice24.securenetsystems.net/CKYE",
+      "language": "english",
+      "state": "Punjab",
+      "url": "https://a7.asurahosting.com:8140/radio.mp3",
       "backup_url": "",
       "hls": false
     },
     {
-      "id": "e5614d86-0593-4cb6-b964-3a0ad346efe3",
-      "name": "Radio Maharani",
-      "category": "Punjabi",
-      "language": "haryanvi",
-      "state": "Haryāna",
-      "url": "https://streamasiacdn.atc-labs.com/radiomaharani.aac",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "376e470a-be0e-4fe8-bb31-f0131400480b",
-      "name": "bhakti Sagar durga maa",
-      "category": "Bhakti",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://stream.zeno.fm/syu0rdutvxhvv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "7907b276-d65a-46f5-bd3f-c04dadaef5ae",
-      "name": "airtelugu",
-      "category": "South",
-      "language": "telugu",
-      "state": "India",
-      "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio032/playlist.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "b5f094d8-e88e-4726-b683-2a586c2c7fb7",
-      "name": "News Radio Malayalam (ന്യൂസ് റേഡിയോ മലയാളം)",
-      "category": "AIR & News",
-      "language": "malayalam",
-      "state": "Karnātaka",
-      "url": "https://a1.asurahosting.com/listen/news_radio_malayalam/radio.mp3",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "cdacacb3-d3ee-4a2b-b57d-d1190472a542",
-      "name": "Namm radio Kannada",
-      "category": "South",
-      "language": "kannada",
-      "state": "India",
-      "url": "https://stream.zenolive.com/bbs8prb015quv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "f993443f-83c3-49e5-8b1d-7368088ba690",
-      "name": "AIR FM Gold Kolkata",
+      "id": "055076b2-6995-4bb4-97c4-7ec36ab2819b",
+      "name": "Akashvani FM Rainbow Kolkata",
       "category": "AIR & News",
       "language": "bangla",
       "state": "India",
-      "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio057/hlspbaudio05764kbps.m3u8",
+      "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio058/hlspbaudio05864kbps.m3u8",
       "backup_url": "",
       "hls": true
     },
     {
-      "id": "73396686-bb0c-4b2b-bc38-97d678f62902",
-      "name": "Akashvani Marathi Mumbai Asmita",
-      "category": "AIR & News",
-      "language": "marathi",
-      "state": "Mahārāshtra",
-      "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum04/air052_Auto.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "6d1e6d60-5c25-423c-9d3c-1466b2aeb50e",
-      "name": "Radio DS mumbai",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://streamasiacdn.atc-labs.com/radiods.aac",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "c8d60651-b42a-471b-8c88-9aa0565bf717",
-      "name": "FM Gold Delhi",
-      "category": "AIR & News",
-      "language": "",
-      "state": "Delhi",
-      "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi03/air003_Auto.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "68fc996f-623e-41ed-8097-834026c8bed2",
-      "name": "tamil-amuthu-trichy-radio",
-      "category": "South",
-      "language": "tamil",
-      "state": "India",
-      "url": "https://stream.zeno.fm/feyrkb9htp8uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "36592ca8-fed2-4d2d-8d30-4b4ae1290d4f",
-      "name": "Red FM 93.5",
+      "id": "56ee995c-76d3-468a-93f2-9d8b8c8d8ca1",
+      "name": "Rafi hit songs",
       "category": "Top India",
       "language": "",
       "state": "India",
-      "url": "https://stream.zeno.fm/9phrkb1e3v8uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "c78faec6-4e12-4d0e-9e70-9c0211a576c2",
-      "name": "Bollywood Workout",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://drive.uber.radio/uber/bollywoodworkout/icecast.audio",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "80b5203b-8cff-416b-87e1-cb7877734c5d",
-      "name": "hitsbollywood",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://node-14.zeno.fm/rqqps6cbe3quv?rj-ttl=5&rj-tok=AAABccQyYG8AGJ3KW_903AafBw",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "1dc5eedd-c7f1-4f82-a3f9-d647da9edcdc",
-      "name": "AURAL RADIO KERALA",
-      "category": "South",
-      "language": "english",
-      "state": "Kerala",
-      "url": "https://live.auralradiokerala.in/auralradio/mp3",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "7f246352-9727-4f83-bac1-f67c8b827fce",
-      "name": "93.5 jamshedpur",
-      "category": "Hindi",
-      "language": "english",
-      "state": "Jhārkhand",
-      "url": "https://stream-281.surfernetwork.com/9phrkb1e3v8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5cGhya2IxZTN2OHV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJIc2hqLVN5dVJoMm5ZZ0Fvbi1Fbm13IiwiaWF0IjoxNzkzMTE2MDcxLCJleHAiOjE3OTMxMTYxMzF9.NyLqCeI1zRJzbG5WcSSBHDNUC07p0mSR-O9hsmopGUk",
+      "url": "https://stream-143.zeno.fm/0zkr7x8ztm0uv?zs=WTPQx8TiQXSo11XU0iyTAQ",
       "backup_url": "",
       "hls": false
     },
@@ -1363,192 +953,262 @@
       "hls": false
     },
     {
-      "id": "e945b484-d039-4e48-9adb-0ead5c590d90",
-      "name": "Golden Voice Radio",
+      "id": "ef207ecc-0670-4034-96ca-eb57e70560a6",
+      "name": "radiobadal",
       "category": "Hindi",
       "language": "hindi",
       "state": "India",
-      "url": "https://stream-159.zeno.fm/s3sqemewrg0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzM3NxZW1ld3JnMHV2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Im9Rd195TnIyUjVXa3JWVlV5TjNLV3ciLCJpYXQiOjE",
+      "url": "https://stream.zeno.fm/nhrtcxg09u8uv",
       "backup_url": "",
       "hls": false
     },
     {
-      "id": "65b52c4f-c12c-461c-9a4e-fc8aa165f082",
-      "name": "Anbu FM Hindi",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://stream.zeno.fm/u7yaqq493v8uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "54389073-cd87-4a18-8a40-c502a2762dca",
-      "name": "FM Rainbow Vijayawada",
-      "category": "South",
-      "language": "telugu",
-      "state": "Andhra Pradesh",
-      "url": "https://radio.wavespb.com/live/bad174fd7eac38d0/bad174fd7eac38d0.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "e3520175-e259-4cc8-b100-1090115d4963",
-      "name": "Radio Rimjhim",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://streamasiacdn.atc-labs.com/radiorimjhim.aac",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "7ee36da8-fcd9-4eb9-a0e5-6e07f0378d06",
-      "name": "Mohabbat Radio",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://stream.zeno.fm/t2ekq8zsgtzuv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "e6bafd25-8e44-4d44-aafc-8a0e29f8a03b",
-      "name": "Akashvani Kurnool",
-      "category": "AIR & News",
-      "language": "telugu",
-      "state": "Andhra Pradesh",
-      "url": "https://radio.wavespb.com/live/57d77b93b7580e24/57d77b93b7580e24.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "9e1c2767-3b68-41b1-8599-f24f5fce164d",
-      "name": "bhojpuri hot song",
-      "category": "Bhojpuri",
-      "language": "bhojpuri",
-      "state": "India",
-      "url": "https://stream.zeno.fm/yz0ncx9gha0uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "37b729d1-4e04-4a51-aea8-f5f517a3d469",
-      "name": "Kishore Kumar Radio",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://stream-48.zeno.fm/0ghtfp8ztm0uv?zs=Kr_rJK1kSsKPKeUo9zgTxw&rj-ttl=5&rj-tok=AAABefQSIpIAGxcgV3Wv5gK8Kg",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "81cee789-221c-45a5-abe0-cc07e8e9589f",
-      "name": "Goldy Cool",
-      "category": "Top India",
-      "language": "",
-      "state": "India",
-      "url": "https://stream.zeno.fm/3k1fb86tfm8uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "30d29cc7-d18a-4064-a840-4cea28d8259e",
-      "name": "RedFlow",
-      "category": "Punjabi",
-      "language": "hindi",
-      "state": "Gujarāt",
-      "url": "https://stream.fixupcare.com/live.mp3",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "ca9e9a51-1639-46ec-852c-4ffad6b15e66",
-      "name": "Akashvani Tirupati",
-      "category": "AIR & News",
-      "language": "telugu",
-      "state": "Andhra Pradesh",
-      "url": "https://radio.wavespb.com/live/1119aa26b4e9f653/1119aa26b4e9f653.m3u8",
-      "backup_url": "",
-      "hls": true
-    },
-    {
-      "id": "ba71d9bd-83de-4208-9e4f-e27b69816161",
-      "name": "latamangeshkarradio",
-      "category": "Top India",
-      "language": "",
-      "state": "India",
-      "url": "https://stream.zeno.fm/87xam8pf7tzuv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "1e62fe4a-b91a-49b1-95ad-6e1a12a6478f",
-      "name": "Bollywood Diwali party",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://drive.uber.radio/uber/bollywooddiwali/icecast.audio",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "8f303edd-8b5b-454f-b3fd-0db4753692f6",
-      "name": "cityfmtamil",
+      "id": "34d73c8f-48d0-46ed-9e29-50626c38c194",
+      "name": "instrumental-music-radio",
       "category": "South",
       "language": "tamil",
       "state": "India",
-      "url": "https://stream.zeno.fm/r4znzpvskchvv",
+      "url": "https://azuracast.vibesounds.in:8030/radio.mp3",
       "backup_url": "",
       "hls": false
     },
     {
-      "id": "bbd76d60-2b5e-48e0-949a-4128570839e6",
-      "name": "Akashvani Vadodara",
+      "id": "f1d46009-8170-42b6-aebd-21b15257a769",
+      "name": "Radio wow bollywood",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://stream.zeno.fm/d22wrdbst5quv.mp3",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "b70248dd-67a7-4c82-a5be-b4d9e3322835",
+      "name": "BEST OF AR RAHMAN TAMIL SONGS",
+      "category": "South",
+      "language": "",
+      "state": "Tamil Nādu",
+      "url": "https://stream-176.zeno.fm/p7b0e3ms97zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwN2IwZTNtczk3enV2IiwiaG9zdCI6InN0cmVhbS0xNzYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IklNa3dEVmF0VEYtVVo5ekQxUURkRVEiLCJpYXQiOjE3MjM3MjM0NTMsImV4cCI6MTcyMzcyMzUxM30.5coumX6SC7zgvRPEriGg9pnWNV6801uGjs4phyhSy6Q",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "a321426a-8815-44a4-9b56-936c665f9d94",
+      "name": "vagai-tamil-fm",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://vtfm2020-vtfm.radioca.st/stream",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "585d5a8f-a080-44d0-8056-6305f7f7b857",
+      "name": "VB Telugu Hyderabad",
       "category": "AIR & News",
-      "language": "gujarati",
-      "state": "Gujarāt",
-      "url": "https://radio.wavespb.com/live/e1c63b2c2b58921f/e1c63b2c2b58921f.m3u8",
+      "language": "telugu",
+      "state": "Telangāna",
+      "url": "https://radio.wavespb.com/live/89969ad91f106dde/89969ad91f106dde.m3u8",
       "backup_url": "",
       "hls": true
     },
     {
-      "id": "13e891a2-4c26-4295-aa2b-d761d9d33d53",
-      "name": "Mukesh Radio",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://stream-014.zeno.fm/mrcz5sus1p8uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "64c906b5-83db-453e-bfcf-b7b35b6c98c2",
-      "name": "Radio Indigo 91.9 FM in Panaji/Bangalore",
-      "category": "Top India",
-      "language": "",
+      "id": "b5f094d8-e88e-4726-b683-2a586c2c7fb7",
+      "name": "News Radio Malayalam (ന്യൂസ് റേഡിയോ മലയാളം)",
+      "category": "AIR & News",
+      "language": "malayalam",
       "state": "Karnātaka",
-      "url": "https://a5.asurahosting.com:8600/radio.mp3",
+      "url": "https://a1.asurahosting.com/listen/news_radio_malayalam/radio.mp3",
       "backup_url": "",
       "hls": false
     },
     {
-      "id": "f9c0f6c6-0a78-4603-a9ba-9232fc00a87b",
-      "name": "Radio Madhoshi",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://stream.zeno.fm/7rsl8fsccf8uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "c30d7319-e273-4eb2-82c3-3421963622eb",
-      "name": "Bhakti Sangeet",
+      "id": "40c7733c-558c-498b-afa0-85262cbcc916",
+      "name": "Shaiva Lahari",
       "category": "Bhakti",
       "language": "english",
       "state": "India",
-      "url": "https://stream.zeno.fm/ut3kgm1vsa0uv",
+      "url": "https://radio.shaivam.org/listen/shaiva-lahari/radio.mp3",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "4c9b5f1c-8d3b-4855-9ac0-eb9cf56a2566",
+      "name": "Vividh Bharti Mumbai",
+      "category": "AIR & News",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio011/hlspbaudio011_Auto.m3u8",
+      "backup_url": "",
+      "hls": true
+    },
+    {
+      "id": "9f069d02-970a-442e-bd1c-15d029b04def",
+      "name": "Agra Radio",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://stream.zeno.fm/m1krtxpk11zuv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "1f4efed5-7654-49f2-bd7d-533668b288da",
+      "name": "Radio Manpasand",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://c5.radioboss.fm:18125/stream",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "a1d47c6b-dc5b-448f-8f13-097467747d4a",
+      "name": "FM City 100.1",
+      "category": "South",
+      "language": "malayalam",
+      "state": "India",
+      "url": "https://stream-151.zeno.fm/4yfsm0d8n98uv?zs=vPZ4f9KeRxm234lLg5HvXw",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "73eba1fd-3bf7-48e7-9289-18084ee342e9",
+      "name": "Radio AMR Kannada",
+      "category": "South",
+      "language": "kannada",
+      "state": "India",
+      "url": "https://stream.zenolive.com/7g8axtgtsg0uv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "47bd7147-2726-4183-837c-07e4fc7f43eb",
+      "name": "Radio Gyansthali 89.6 FM",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "Uttar Pradesh",
+      "url": "https://streamasiacdn.atc-labs.com/gyansthali.aac",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "fd815d55-ac80-4c70-9d40-ea8c7cdf77f4",
+      "name": "thendral-fm-radio",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://stream.zeno.fm/xzt706p3h2zuv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "ee7e7816-ab67-4e34-9684-66224df9804d",
+      "name": "Bollywood Gold Revivals",
+      "category": "Hindi",
+      "language": "english",
+      "state": "India",
+      "url": "https://stream.zenolive.com/0xsvm1nr7a5tv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "800ebe45-0d3f-4f06-a4a7-63b4450ee460",
+      "name": "vividhbharathitamil",
+      "category": "AIR & News",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/playlist.m3u8",
+      "backup_url": "",
+      "hls": true
+    },
+    {
+      "id": "8e30841f-01e0-4e5a-90a7-fd629f26beb5",
+      "name": "Pew Hits Desi",
+      "category": "Hindi",
+      "language": "bollywood",
+      "state": "Mahārāshtra",
+      "url": "https://pewhits.duckdns.org/stream/pewhitsdesi",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "cdacacb3-d3ee-4a2b-b57d-d1190472a542",
+      "name": "Namm radio Kannada",
+      "category": "South",
+      "language": "kannada",
+      "state": "India",
+      "url": "https://stream.zenolive.com/bbs8prb015quv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "1dc5eedd-c7f1-4f82-a3f9-d647da9edcdc",
+      "name": "AURAL RADIO KERALA",
+      "category": "South",
+      "language": "english",
+      "state": "Kerala",
+      "url": "https://live.auralradiokerala.in/auralradio/mp3",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "e5614d86-0593-4cb6-b964-3a0ad346efe3",
+      "name": "Radio Maharani",
+      "category": "Punjabi",
+      "language": "haryanvi",
+      "state": "Haryāna",
+      "url": "https://streamasiacdn.atc-labs.com/radiomaharani.aac",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "68fc996f-623e-41ed-8097-834026c8bed2",
+      "name": "tamil-amuthu-trichy-radio",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://stream.zeno.fm/feyrkb9htp8uv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "376e470a-be0e-4fe8-bb31-f0131400480b",
+      "name": "bhakti Sagar durga maa",
+      "category": "Bhakti",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://stream.zeno.fm/syu0rdutvxhvv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "2dae133b-a449-4a94-9c28-1bc84e3302c6",
+      "name": "90s Super Hits (Telugu Big FM)",
+      "category": "South",
+      "language": "telugu",
+      "state": "India",
+      "url": "https://stream.zeno.fm/zuu89d1pgzzuv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "61aee13c-9470-40f6-baef-c3fabd5079b3",
+      "name": "chellam-fm",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://sugu.radioca.st/stream/;stream/1",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "274c7642-7a97-422b-b1e9-956e9e5f1186",
+      "name": "Radio Mast Marathi",
+      "category": "Marathi",
+      "language": "english",
+      "state": "India",
+      "url": "https://stream.zeno.fm/8fqvoovoiwtuv",
       "backup_url": "",
       "hls": false
     },
@@ -1563,32 +1223,152 @@
       "hls": false
     },
     {
-      "id": "5baa918a-01b6-4231-abab-9f8f9cfefb2f",
-      "name": "Gurbani Kirtan",
-      "category": "Bhakti",
-      "language": "punjabi",
-      "state": "India",
-      "url": "https://gurbanikirtan.radioca.st/start.mp3",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "3c85bc44-4dac-4d4d-aab2-ef9a2b79233b",
-      "name": "Anbu FM Malayalam",
-      "category": "South",
-      "language": "malayalam",
-      "state": "India",
-      "url": "https://stream.zeno.fm/8ca40byv4x8uv",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "9a60d09a-a363-4764-90d9-52e7608cc7f9",
-      "name": "My Radio DJ",
+      "id": "e945b484-d039-4e48-9adb-0ead5c590d90",
+      "name": "Golden Voice Radio",
       "category": "Hindi",
       "language": "hindi",
       "state": "India",
-      "url": "https://stream.zeno.fm/84h97t3ewg0uv",
+      "url": "https://stream-159.zeno.fm/s3sqemewrg0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzM3NxZW1ld3JnMHV2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Im9Rd195TnIyUjVXa3JWVlV5TjNLV3ciLCJpYXQiOjE",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "7f0bcc30-5fa9-4027-8dbf-94484068cb8b",
+      "name": "Bollywood 2000's",
+      "category": "Hindi",
+      "language": "",
+      "state": "India",
+      "url": "https://2.mystreaming.net/uber/bollywood2000s/icecast.audio",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "80b5203b-8cff-416b-87e1-cb7877734c5d",
+      "name": "hitsbollywood",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://node-14.zeno.fm/rqqps6cbe3quv?rj-ttl=5&rj-tok=AAABccQyYG8AGJ3KW_903AafBw",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "37b729d1-4e04-4a51-aea8-f5f517a3d469",
+      "name": "Kishore Kumar Radio",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://stream-48.zeno.fm/0ghtfp8ztm0uv?zs=Kr_rJK1kSsKPKeUo9zgTxw&rj-ttl=5&rj-tok=AAABefQSIpIAGxcgV3Wv5gK8Kg",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "5307adf1-a402-49bf-91eb-d2a4fdcbec81",
+      "name": "Vividh Bharati Service (VBS)",
+      "category": "AIR & News",
+      "language": "english",
+      "state": "India",
+      "url": "https://radio.wavespb.com/live/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8",
+      "backup_url": "",
+      "hls": true
+    },
+    {
+      "id": "f993443f-83c3-49e5-8b1d-7368088ba690",
+      "name": "AIR FM Gold Kolkata",
+      "category": "AIR & News",
+      "language": "bangla",
+      "state": "India",
+      "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio057/hlspbaudio05764kbps.m3u8",
+      "backup_url": "",
+      "hls": true
+    },
+    {
+      "id": "64c906b5-83db-453e-bfcf-b7b35b6c98c2",
+      "name": "Radio Indigo 91.9 FM in Panaji/Bangalore",
+      "category": "Top India",
+      "language": "",
+      "state": "Karnātaka",
+      "url": "https://a5.asurahosting.com:8600/radio.mp3",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "65b52c4f-c12c-461c-9a4e-fc8aa165f082",
+      "name": "Anbu FM Hindi",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://stream.zeno.fm/u7yaqq493v8uv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "7ee36da8-fcd9-4eb9-a0e5-6e07f0378d06",
+      "name": "Mohabbat Radio",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://stream.zeno.fm/t2ekq8zsgtzuv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "ebf40705-f68b-491c-9722-8182a4297385",
+      "name": "tamil-2021-latest-hits",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://stream.zeno.fm/dkxftg6k7tzuv.aac",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "7907b276-d65a-46f5-bd3f-c04dadaef5ae",
+      "name": "airtelugu",
+      "category": "South",
+      "language": "telugu",
+      "state": "India",
+      "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio032/playlist.m3u8",
+      "backup_url": "",
+      "hls": true
+    },
+    {
+      "id": "73396686-bb0c-4b2b-bc38-97d678f62902",
+      "name": "Akashvani Marathi Mumbai Asmita",
+      "category": "AIR & News",
+      "language": "marathi",
+      "state": "Mahārāshtra",
+      "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum04/air052_Auto.m3u8",
+      "backup_url": "",
+      "hls": true
+    },
+    {
+      "id": "c78faec6-4e12-4d0e-9e70-9c0211a576c2",
+      "name": "Bollywood Workout",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://drive.uber.radio/uber/bollywoodworkout/icecast.audio",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "7f246352-9727-4f83-bac1-f67c8b827fce",
+      "name": "93.5 jamshedpur",
+      "category": "Hindi",
+      "language": "english",
+      "state": "Jhārkhand",
+      "url": "https://stream-281.surfernetwork.com/9phrkb1e3v8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5cGhya2IxZTN2OHV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJIc2hqLVN5dVJoMm5ZZ0Fvbi1Fbm13IiwiaWF0IjoxNzkzMTE2MDcxLCJleHAiOjE3OTMxMTYxMzF9.NyLqCeI1zRJzbG5WcSSBHDNUC07p0mSR-O9hsmopGUk",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "1e62fe4a-b91a-49b1-95ad-6e1a12a6478f",
+      "name": "Bollywood Diwali party",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://drive.uber.radio/uber/bollywooddiwali/icecast.audio",
       "backup_url": "",
       "hls": false
     },
@@ -1613,42 +1393,52 @@
       "hls": false
     },
     {
-      "id": "348f40ed-a021-48df-8856-9fafad469530",
-      "name": "Akashvani Suratgarh",
-      "category": "AIR & News",
+      "id": "30d29cc7-d18a-4064-a840-4cea28d8259e",
+      "name": "RedFlow",
+      "category": "Punjabi",
       "language": "hindi",
-      "state": "Rājasthān",
-      "url": "https://radio.wavespb.com/live/1c07d04e88eb31c8/1c07d04e88eb31c8.m3u8",
+      "state": "Gujarāt",
+      "url": "https://stream.fixupcare.com/live.mp3",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "3c85bc44-4dac-4d4d-aab2-ef9a2b79233b",
+      "name": "Anbu FM Malayalam",
+      "category": "South",
+      "language": "malayalam",
+      "state": "India",
+      "url": "https://stream.zeno.fm/8ca40byv4x8uv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "c8d60651-b42a-471b-8c88-9aa0565bf717",
+      "name": "FM Gold Delhi",
+      "category": "AIR & News",
+      "language": "",
+      "state": "Delhi",
+      "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi03/air003_Auto.m3u8",
       "backup_url": "",
       "hls": true
     },
     {
-      "id": "89d68203-b3a0-4d95-b780-a37d3a9c90b2",
-      "name": "BMZ Radio",
-      "category": "Hindi",
-      "language": "hindi",
+      "id": "a88e6a79-b00c-4a3e-a06a-49335f07faf4",
+      "name": "tamil-amuthu-mellisai-radio",
+      "category": "South",
+      "language": "tamil",
       "state": "India",
-      "url": "https://stream.zeno.fm/uy91e749fv8uv",
+      "url": "https://stream.zeno.fm/bfh4ywts2f8uv",
       "backup_url": "",
       "hls": false
     },
     {
-      "id": "82328615-bb80-4cb6-b5b2-f736942ce398",
-      "name": "Radio Bollywood Gaane Purane",
-      "category": "Hindi",
-      "language": "",
-      "state": "India",
-      "url": "https://stream-145.zeno.fm/6n6ewddtad0uv?zs=Hc47dloSRx-vBgJnNOT8DA",
-      "backup_url": "",
-      "hls": false
-    },
-    {
-      "id": "8011b8d5-cee4-4464-8b7c-00dd6a9605b9",
-      "name": "Radio Active 90.4 FM",
+      "id": "a0f09d07-716b-4d8f-9c83-23002fc9185c",
+      "name": "bollywooddance",
       "category": "Hindi",
       "language": "hindi",
       "state": "India",
-      "url": "https://stream.zeno.fm/xwhhyc5nyk8uv",
+      "url": "https://drive.uber.radio/uber/bollywooddance/icecast.audio",
       "backup_url": "",
       "hls": false
     },
@@ -1663,6 +1453,26 @@
       "hls": true
     },
     {
+      "id": "8f303edd-8b5b-454f-b3fd-0db4753692f6",
+      "name": "cityfmtamil",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://stream.zeno.fm/r4znzpvskchvv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "81cee789-221c-45a5-abe0-cc07e8e9589f",
+      "name": "Goldy Cool",
+      "category": "Top India",
+      "language": "",
+      "state": "India",
+      "url": "https://stream.zeno.fm/3k1fb86tfm8uv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
       "id": "603c2d86-c02a-47d9-9c1c-06cd1f1d748d",
       "name": "Akashvani Rajkot",
       "category": "AIR & News",
@@ -1673,32 +1483,52 @@
       "hls": true
     },
     {
-      "id": "ebf40705-f68b-491c-9722-8182a4297385",
-      "name": "tamil-2021-latest-hits",
-      "category": "South",
-      "language": "tamil",
+      "id": "90c2ba2b-8b89-4aaf-8dd4-e999d27b4c5f",
+      "name": "Back 2 Back Hindi Songs",
+      "category": "Hindi",
+      "language": "hindi",
       "state": "India",
-      "url": "https://stream.zeno.fm/dkxftg6k7tzuv.aac",
+      "url": "https://stream.zeno.fm/txj78is1iejtv",
       "backup_url": "",
       "hls": false
     },
     {
-      "id": "f314973e-4acd-40eb-9904-9e5f2dd5a645",
-      "name": "Chak de India",
+      "id": "6d1e6d60-5c25-423c-9d3c-1466b2aeb50e",
+      "name": "Radio DS mumbai",
       "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://streamasiacdn.atc-labs.com/radiods.aac",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "e8dc002e-d989-468c-86b3-f0a4bd0857d0",
+      "name": "FM Rainbow 101.4 Chennai",
+      "category": "AIR & News",
+      "language": "english",
+      "state": "Tamil Nādu",
+      "url": "https://radio.wavespb.com/live/b20ff2fc0bb34b3d/b20ff2fc0bb34b3d.m3u8",
+      "backup_url": "",
+      "hls": true
+    },
+    {
+      "id": "ba71d9bd-83de-4208-9e4f-e27b69816161",
+      "name": "latamangeshkarradio",
+      "category": "Top India",
       "language": "",
       "state": "India",
-      "url": "https://listen.nobexradio.com/station_chakdeindia?ref=radiobrowser",
+      "url": "https://stream.zeno.fm/87xam8pf7tzuv",
       "backup_url": "",
       "hls": false
     },
     {
-      "id": "2dae133b-a449-4a94-9c28-1bc84e3302c6",
-      "name": "90s Super Hits (Telugu Big FM)",
-      "category": "South",
-      "language": "telugu",
+      "id": "8011b8d5-cee4-4464-8b7c-00dd6a9605b9",
+      "name": "Radio Active 90.4 FM",
+      "category": "Hindi",
+      "language": "hindi",
       "state": "India",
-      "url": "https://stream.zeno.fm/zuu89d1pgzzuv",
+      "url": "https://stream.zeno.fm/xwhhyc5nyk8uv",
       "backup_url": "",
       "hls": false
     },
@@ -1713,12 +1543,12 @@
       "hls": false
     },
     {
-      "id": "d5140a0b-88ea-4327-b70a-b606ecea9185",
-      "name": "Radio Saptarang",
-      "category": "Hindi",
-      "language": "hindi",
+      "id": "7272a143-4a8e-4ed8-85a0-9b984fd5e551",
+      "name": "tamilkaterumbufm",
+      "category": "South",
+      "language": "tamil",
       "state": "India",
-      "url": "https://stream-58.zeno.fm/ttcsc4tf8yzuv",
+      "url": "https://tamilkaterumbufm-prabak78.radioca.st/stream",
       "backup_url": "",
       "hls": false
     },
@@ -1733,24 +1563,14 @@
       "hls": false
     },
     {
-      "id": "0161eb43-78f1-4cbb-927c-56d05a6ffa06",
-      "name": "vividh-bharati-chennai",
+      "id": "18dec9c2-69b2-4392-8882-985f14e8dae2",
+      "name": "akashvanikarnataka",
       "category": "AIR & News",
-      "language": "tamil",
+      "language": "kannada",
       "state": "India",
-      "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/chunklist.m3u8",
+      "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio030/hlspbaudio030_Auto.m3u8",
       "backup_url": "",
       "hls": true
-    },
-    {
-      "id": "f811e82a-823a-4bdb-b29b-68dd3d0b2e08",
-      "name": "Rangeela Radio",
-      "category": "Hindi",
-      "language": "hindi",
-      "state": "India",
-      "url": "https://rangeelaradio.radioca.st/;",
-      "backup_url": "",
-      "hls": false
     },
     {
       "id": "4083ff49-bbd7-40c9-9e7d-50630a0e583d",
@@ -1763,12 +1583,142 @@
       "hls": false
     },
     {
-      "id": "4a7bb0ea-2521-4362-9f3e-92e6173edd43",
-      "name": "retrobollywood",
+      "id": "f5a779b1-f57e-48e4-9706-96db9249b1cb",
+      "name": "tamil-amuthu-madurai-radio",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://stream-156.zeno.fm/utmhndkgtp8uv?zs=J185Dl-ASQW-m1uTNJ2mUg",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "c30d7319-e273-4eb2-82c3-3421963622eb",
+      "name": "Bhakti Sangeet",
+      "category": "Bhakti",
+      "language": "english",
+      "state": "India",
+      "url": "https://stream.zeno.fm/ut3kgm1vsa0uv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "1e2c7307-9934-4222-8488-6ad5ec0d41eb",
+      "name": "Akashvani Punjabi",
+      "category": "AIR & News",
+      "language": "panjabi",
+      "state": "Punjab",
+      "url": "https://radio.wavespb.com/live/5adc4acbbdd1f6cf/5adc4acbbdd1f6cf.m3u8",
+      "backup_url": "",
+      "hls": true
+    },
+    {
+      "id": "9f2c7d71-a2e5-4455-b1e5-09dc763c9eff",
+      "name": "Radio Jagriti 90.4 FM",
+      "category": "Top India",
+      "language": "",
+      "state": "Jhārkhand",
+      "url": "https://stream.zeno.fm/kgdue4hmffhvv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "54389073-cd87-4a18-8a40-c502a2762dca",
+      "name": "FM Rainbow Vijayawada",
+      "category": "South",
+      "language": "telugu",
+      "state": "Andhra Pradesh",
+      "url": "https://radio.wavespb.com/live/bad174fd7eac38d0/bad174fd7eac38d0.m3u8",
+      "backup_url": "",
+      "hls": true
+    },
+    {
+      "id": "f314973e-4acd-40eb-9904-9e5f2dd5a645",
+      "name": "Chak de India",
+      "category": "Hindi",
+      "language": "",
+      "state": "India",
+      "url": "https://listen.nobexradio.com/station_chakdeindia?ref=radiobrowser",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "d13d3a84-24e6-4644-ab76-58863de0a157",
+      "name": "Air FM Rainbow Bangalore",
+      "category": "AIR & News",
+      "language": "kannada",
+      "state": "India",
+      "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio031/playlist.m3u8",
+      "backup_url": "",
+      "hls": true
+    },
+    {
+      "id": "f9c0f6c6-0a78-4603-a9ba-9232fc00a87b",
+      "name": "Radio Madhoshi",
       "category": "Hindi",
       "language": "hindi",
       "state": "India",
-      "url": "https://stream.zeno.fm/g372rxef798uv",
+      "url": "https://stream.zeno.fm/7rsl8fsccf8uv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "e3520175-e259-4cc8-b100-1090115d4963",
+      "name": "Radio Rimjhim",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://streamasiacdn.atc-labs.com/radiorimjhim.aac",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "9e1c2767-3b68-41b1-8599-f24f5fce164d",
+      "name": "bhojpuri hot song",
+      "category": "Bhojpuri",
+      "language": "bhojpuri",
+      "state": "India",
+      "url": "https://stream.zeno.fm/yz0ncx9gha0uv",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "d0b84438-f20c-49ec-b966-02f6f5821931",
+      "name": "Radio Terna 90.4 FM",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://radio.garden/api/ara/content/listen/MzpZd2nQ/channel.mp3",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "5046e336-711e-45ac-bf6d-e27a77e74269",
+      "name": "bollywood Sonu nigam",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://streaming.exclusive.radio/uber/bollywoodsonunigam/icecast.audio",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "b0e909d5-252d-4dd9-9ddd-7eed2889a3c9",
+      "name": "986 FM Malayalam ( Added By Hari krishnan)",
+      "category": "South",
+      "language": "malayalam",
+      "state": "India",
+      "url": "https://stream.qfmradio.qa/986fm",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "f811e82a-823a-4bdb-b29b-68dd3d0b2e08",
+      "name": "Rangeela Radio",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://rangeelaradio.radioca.st/;",
       "backup_url": "",
       "hls": false
     },
@@ -1783,24 +1733,74 @@
       "hls": false
     },
     {
-      "id": "9f2c7d71-a2e5-4455-b1e5-09dc763c9eff",
-      "name": "Radio Jagriti 90.4 FM",
-      "category": "Top India",
+      "id": "c733be60-9eb4-47a3-bd67-02520bb27efb",
+      "name": "Aakashvani Kochi Main",
+      "category": "AIR & News",
       "language": "",
-      "state": "Jhārkhand",
-      "url": "https://stream.zeno.fm/kgdue4hmffhvv",
+      "state": "Kerala",
+      "url": "https://radio.wavespb.com/live/70400e7510e87cdf/70400e7510e87cdf.m3u8",
+      "backup_url": "",
+      "hls": true
+    },
+    {
+      "id": "c3700b9d-ebf9-4d86-b0e9-a8a98ad30bb2",
+      "name": "eaglefm",
+      "category": "South",
+      "language": "tamil",
+      "state": "India",
+      "url": "https://streaming.radio.co/sf833cd785/listen",
       "backup_url": "",
       "hls": false
     },
     {
-      "id": "d13d3a84-24e6-4644-ab76-58863de0a157",
-      "name": "Air FM Rainbow Bangalore",
-      "category": "AIR & News",
-      "language": "kannada",
+      "id": "30f5dd14-b52d-4387-889e-19c328b52d85",
+      "name": "London Telugu Radio",
+      "category": "South",
+      "language": "",
       "state": "India",
-      "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio031/playlist.m3u8",
+      "url": "https://c14.radioboss.fm:8033/stream",
+      "backup_url": "https://c14.radioboss.fm/playlist/33/stream.m3u",
+      "hls": false
+    },
+    {
+      "id": "4a7bb0ea-2521-4362-9f3e-92e6173edd43",
+      "name": "retrobollywood",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://stream.zeno.fm/g372rxef798uv",
       "backup_url": "",
-      "hls": true
+      "hls": false
+    },
+    {
+      "id": "c840d263-7418-454c-8c4d-eb550b8e2eac",
+      "name": "Radio Nagpur Live",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "Mahārāshtra",
+      "url": "https://a6.asurahosting.com:8360/radio.mp3",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "82328615-bb80-4cb6-b5b2-f736942ce398",
+      "name": "Radio Bollywood Gaane Purane",
+      "category": "Hindi",
+      "language": "",
+      "state": "India",
+      "url": "https://stream-145.zeno.fm/6n6ewddtad0uv?zs=Hc47dloSRx-vBgJnNOT8DA",
+      "backup_url": "",
+      "hls": false
+    },
+    {
+      "id": "94a2f671-f1a4-44ca-8ba2-76aef2ad7653",
+      "name": "Bollywood Super Cool Hits",
+      "category": "Hindi",
+      "language": "hindi",
+      "state": "India",
+      "url": "https://stream.zeno.fm/xqsikanrsywvv",
+      "backup_url": "",
+      "hls": false
     }
   ]
 }
